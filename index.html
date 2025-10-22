@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ярослав — сайт‑визитка</title>
+  <meta name="description" content="Закуп рекламы в Telegram, рекламные креативы, консультации. Ярослав — интернет‑маркетолог." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg: #0b0c10;
+      --card: #121319;
+      --muted: #9aa3af;
+      --text: #e5e7eb;
+      --accent: #267DFF; /* можно менять в одном месте */
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --maxw: 1040px;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:#f8fafc; --card:#ffffff; --text:#0b1220; --muted:#6b7280; box-shadow: none; }
+    }
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: var(--bg); color: var(--text); line-height:1.6;
+    }
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:32px 20px 80px}
+    header{display:flex; gap:24px; align-items:center; padding:24px; background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow)}
+    header img{width:112px; height:112px; border-radius:14px; object-fit:cover; background:#222}
+    header .meta{flex:1}
+    h1{font-size:28px; line-height:1.2; margin:0 0 6px 0}
+    .role{color:var(--muted); margin:0 0 12px 0}
+    .contacts{display:flex; flex-wrap:wrap; gap:8px}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:10px; text-decoration:none; border:1px solid rgba(255,255,255,.08); background:#0f172a; color:#e5e7eb}
+    .btn:hover{border-color:rgba(255,255,255,.2)}
+    .btn.accent{background:var(--accent); color:#fff; border-color:transparent}
+
+    .grid{display:grid; gap:20px}
+    @media (min-width:900px){ .grid.cols-2{grid-template-columns:1.1fr .9fr} }
+
+    .card{background:var(--card); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow)}
+    .card h2{margin:0 0 12px 0; font-size:22px}
+    .muted{color:var(--muted)}
+    .list{display:grid; gap:8px; padding-left:18px}
+    .list li{margin:0}
+
+    .services{display:grid; gap:20px}
+    @media (min-width:900px){ .services{grid-template-columns:repeat(2,1fr)} }
+
+    .service{display:flex; flex-direction:column; gap:14px}
+    .service h3{margin:0; font-size:18px}
+    .price{font-weight:600; color:var(--warn); margin-top:auto;}
+    .cta-row{display:flex; gap:10px; flex-wrap:wrap}
+
+    footer{margin-top:36px; color:var(--muted); font-size:14px; text-align:center}
+
+    /* мелкие улучшалки */
+    .kpis{display:flex; gap:16px; flex-wrap:wrap}
+    .kpi{padding:10px 12px; background:rgba(255,255,255,.04); border-radius:10px; font-size:14px}
+
+    .tag{display:inline-block; padding:3px 8px; border-radius:999px; font-size:12px; background:rgba(38,125,255,.14); color:var(--accent);}
+      /* Мобильная адаптация */
+    @media (max-width: 640px){
+      .wrap{padding:20px 14px 60px}
+      header{flex-direction:column; align-items:flex-start; gap:16px}
+      header img{width:96px; height:96px}
+      .contacts{width:100%}
+      .contacts .btn{flex:1; justify-content:center}
+      .grid.cols-2{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+      .cta-row{width:100%}
+      .cta-row .btn{flex:1; justify-content:center}
+      .btn{padding:12px 14px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HERO -->
+    <header>
+      <!-- Замените src на свою фотографию: /assets/photo.jpg -->
+      <img src="assets/photo.jpg" alt="Фото — Ярослав" />
+      <div class="meta">
+        <h1>Ярослав</h1>
+        <p class="role">Интернет‑маркетолог • Закупщик рекламы в Telegram • Автор креативов</p>
+        <div class="kpis">
+          <span class="kpi">Опыт в Telegram: 1.5+ года</span>
+          <span class="kpi">Рынки: СНГ</span>
+          <span class="kpi">Формат: фриланс</span>
+        </div>
+      </div>
+      <nav class="contacts">
+        <a class="btn accent" href="https://t.me/nayarek" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn" href="#services">Услуги</a>
+        <a class="btn" href="#about">Обо мне</a>
+      </nav>
+    </header>
+
+    <div class="grid cols-2" style="margin-top:20px">
+      <!-- КРАТКАЯ СВОДКА -->
+      <section class="card">
+        <h2>Краткая сводка</h2>
+        <ul class="list">
+          <li><strong>Локация:</strong> Казахстан (Asia/Almaty)</li>
+          <li><strong>Гражданство:</strong> РФ</li>
+          <li><strong>Род деятельности:</strong> закуп рекламы, рекламные креативы, консультации</li>
+          <li><strong>Формат работы:</strong> удалённо, отчётность в Google Таблицах</li>
+          <li><strong>Связь:</strong> <a href="https://t.me/nayarek" target="_blank" rel="noopener">@nayarek</a></li>
+        </ul>
+      </section>
+
+      <!-- БЛОК ЗНАКОМСТВА -->
+      <section id="about" class="card">
+        <h2>Давайте познакомимся <span aria-label="emoji" title="">😎</span></h2>
+        <p>Меня зовут Ярослав. Последние полтора года работаю в Telegram: закупаю рекламу и пишу рекламные креативы.</p>
+        <p>Если кратко: помогаю вам привлекать живой трафик по вменяемой цене. Подбираю площадки, договариваюсь об условиях, контролирую выходы и отвечаю за результат.</p>
+        <p>Пришёл в Telegram весной 2024 после двух лет программирования. Стартовал с IT‑тематики, затем прошёл первое обучение и вышел на рынок услуг.</p>
+        <p>Постоянно докручиваю экспертизу: книги, блоги, подкасты, мини‑гайды, курсы. Теория подкрепляет практику и ускоряет рост.</p>
+        <p>Здесь делюсь опытом: закупы рекламы, креативы, фриланс и немного жизни вокруг этого. Вопросы — в личку: <a href="https://t.me/nayarek" target="_blank" rel="noopener">@nayarek</a>.</p>
+      </section>
+    </div>
+
+    <!-- УСЛУГИ -->
+    <section id="services" class="card" style="margin-top:20px">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap">
+        <h2 style="margin:0">Услуги</h2>
+        <span class="tag">Telegram‑маркетинг</span>
+      </div>
+      <div class="services" style="margin-top:16px">
+
+        <!-- Закуп рекламы -->
+        <article class="service card">
+          <h3>💰 Закуп рекламы</h3>
+          <p>Подберу каналы под вашу тематику, проанализирую метрики, договорюсь с админами о цене, дате и времени, проконтролирую выход поста.</p>
+          <p>На всём пути веду отчётность в Google Таблице: все данные у вас под рукой, я на связи и отвечаю на вопросы.</p>
+          <p><strong>Вы получаете:</strong> экономию до 20% бюджета за счёт скидок, целевую вовлечённую аудиторию и полный контроль без личного участия.</p>
+          <p class="price">Стоимость: 15–20% от бюджета</p>
+          <div class="cta-row">
+            <a class="btn accent" href="https://t.me/nayarek" target="_blank" rel="noopener">Обсудить закуп</a>
+          </div>
+        </article>
+
+        <!-- Рекламный креатив -->
+        <article class="service card">
+          <h3>💡 Рекламный креатив</h3>
+          <p>Напишу рекламный текст с медиа или без. При низкой конверсии — до трёх замен, чтобы выйти на лучшую цену за лида/подписчика. Подберу 2–3 канала для теста.</p>
+          <p><strong>Вы получаете:</strong> дешёвого лида или подписчика, лояльную аудиторию и экономию времени на создании и тестах.</p>
+          <p class="price">Стоимость: от 5 490 ₽</p>
+          <div class="cta-row">
+            <a class="btn accent" href="https://t.me/nayarek" target="_blank" rel="noopener">Обсудить креатив</a>
+          </div>
+        </article>
+
+        <!-- Консультация -->
+        <article class="service card">
+          <h3>💬 Консультация</h3>
+          <p>Вы присылаете список вопросов. Если берусь, согласуем дату и время. До созвона готовлю ответы и оформляю их в закрытом канале — он остаётся у вас.</p>
+          <p>После консультации остаюсь на связи и отвечаю на вопросы. При необходимости — повторный сеанс без доплаты.</p>
+          <p class="price">Стоимость: 6 990 ₽</p>
+          <div class="cta-row">
+            <a class="btn accent" href="https://t.me/nayarek" target="_blank" rel="noopener">Назначить консультацию</a>
+          </div>
+        </article>
+
+        <!-- Пакет: Закуп + Креатив -->
+        <article class="service card">
+          <h3>🧩 Пакет: закуп + креатив</h3>
+          <p>Комплексное ведение под ключ: стратегию закупа, подбор и переговоры по площадкам, контроль выходов, + создание и тестирование креативов.</p>
+          <p><strong>Для кого:</strong> запуск новых каналов, перезапуск, снижение CPL/CPA при стабильном качестве трафика.</p>
+          <p class="price">Стоимость: персональная смета (обычно выгоднее, чем по отдельности)</p>
+          <div class="cta-row">
+            <a class="btn accent" href="https://t.me/nayarek" target="_blank" rel="noopener">Запросить пакет</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Ярослав • <a href="https://t.me/nayarek" target="_blank" rel="noopener">@nayarek</a>
+    </footer>
+  </div>
+
+  <script>
+    // год в подвале
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
